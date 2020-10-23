@@ -26,15 +26,12 @@ Eu como usuário gostaria de gerar um relatório dos pedidos por e-commerce, por
 
 ## Visão Lógica
 ### Packages Diagram
-
 ![packagesDiagram_img](https://user-images.githubusercontent.com/18580532/97052404-53f78300-1557-11eb-86c1-09c52a787b8e.jpg)
 
-
-
-
+### Component Diagram
+![Component Diagram_img](https://user-images.githubusercontent.com/18580532/97056075-7c36b000-155e-11eb-968c-ec39636eac1d.jpg)
 
 ## Visão da Implantação
-
 ![Deployment Diagram](https://user-images.githubusercontent.com/18580532/97052979-632b0080-1558-11eb-9e04-023d3b707b5a.jpg)
 
 
